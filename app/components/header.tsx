@@ -251,6 +251,7 @@ export default function Header() {
 
           <Link
             href="/blog"
+            onClick={closeMenu}
             className="border-b border-[#213555]/10 py-4 text-sm font-medium text-[#213555] transition hover:text-[#C94A2E]"
           >
             Blogs
