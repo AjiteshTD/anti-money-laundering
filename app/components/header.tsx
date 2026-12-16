@@ -140,6 +140,13 @@ export default function Header() {
           </div>
 
           <Link
+            href="/blog"
+            className="text-sm font-medium text-[#213555] transition hover:text-[#C94A2E]"
+          >
+            Blogs
+          </Link>
+
+           <Link
             href="/contact"
             className="text-sm font-medium text-[#213555] transition hover:text-[#C94A2E]"
           >
@@ -243,21 +250,20 @@ export default function Header() {
           </div>
 
           <Link
-            href="/contact"
-            onClick={closeMenu}
+            href="/blog"
             className="border-b border-[#213555]/10 py-4 text-sm font-medium text-[#213555] transition hover:text-[#C94A2E]"
           >
-            Contact
+            Blogs
           </Link>
 
           <Link
             href="/contact"
             onClick={closeMenu}
-            className="group inline-flex items-center gap-3 rounded-full bg-primary px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-primary/20 transition hover:-translate-y-1 hover:bg-primary-hover"
-              >
-            Get in Touch
-            <ArrowUpRight size={16} />
+            className=" border-[#213555]/10 py-4 text-sm font-medium text-[#213555] transition hover:text-[#C94A2E]"
+          >
+            Contact
           </Link>
+
 
         </nav>
       </div>
