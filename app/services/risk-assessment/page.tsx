@@ -210,7 +210,7 @@ export default function RiskAssessmentPage() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#213555]/65 via-transparent to-transparent" />
 
-              <div className="absolute bottom-6 left-6 right-6 rounded-xl border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
+              <div className="absolute bottom-6 left-6 w-fit right-6 rounded-xl border border-white/20 bg-white/95 p-5 shadow-xl backdrop-blur-md sm:bottom-8 sm:left-8 sm:right-8">
                 <div className="flex items-center gap-3">
                   <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#C94A2E]/10 text-[#C94A2E]">
                     <ChartNoAxesCombined size={23} />

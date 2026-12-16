@@ -166,26 +166,38 @@ export default function Footer() {
 
             <ul className="space-y-4 text-sm text-slate-300/80">
               <li>
-                <Link href="/services" className="transition hover:text-[#E58B76]">
-                  AML/CTF Compliance
+                <Link href="/customer-due-diligence" className="transition hover:text-[#E58B76]">
+                  Customer Due Diligence
                 </Link>
               </li>
 
               <li>
-                <Link href="/services" className="transition hover:text-[#E58B76]">
+                <Link href="/screening-verification" className="transition hover:text-[#E58B76]">
+                  Screening Verification
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/risk-assessment" className="transition hover:text-[#E58B76]">
                   Risk Assessment
                 </Link>
               </li>
 
               <li>
-                <Link href="/services" className="transition hover:text-[#E58B76]">
-                  Compliance Support
+                <Link href="/aml-ctf-programs" className="transition hover:text-[#E58B76]">
+                  Aml Ctf Programs
                 </Link>
               </li>
 
               <li>
-                <Link href="/services" className="transition hover:text-[#E58B76]">
-                  Training & Guidance
+                <Link href="/reporting-record-keeping" className="transition hover:text-[#E58B76]">
+                  Reporting Record Keeping
+                </Link>
+              </li>
+
+              <li>
+                <Link href="/managed-compliance" className="transition hover:text-[#E58B76]">
+                  Managed Compliance
                 </Link>
               </li>
             </ul>
